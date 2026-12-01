@@ -1,144 +1,308 @@
-    <!DOCTYPE html>
-    <html lang="en"> 
-        <head>
-            <meta charset="UTF-8">
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>The Elegance of Haya | Modest Fashion & Styling</title>
-        <meta name="description" content="Discover The Elegance of Haya where Islamic modesty meets modern fashion, refined styling, noble presence, dignity, and timeless elegance.">
+        <title>The Elegance of Haya | Attir</title>
+        <meta name="description" content="Discover The Elegance of Haya where Islamic modesty meets modern fashion, refined styling, noble presence, dignity, and timeless elegance..">
         <meta name="robots" content="index, follow">
-        <meta name="author" content="The Elegance of Haya">
-        <meta name="theme-color" content="#1A1A1A">
-        <link rel="icon" type="image/png" href="Image/logo/scissor.png">
-        <link rel="stylesheet" href="css/style.css">
-            <style>
-                body {
-                    background-color: #ECF2F0;
-                    font-family: Arial, sans-serif;
-                    line-height: 1.6;
-                    padding:0px;
-                    margin: 0px;
-                }
-                header {
-                    display: flex;
-                    flex-direction: column;
-                    align-items: center;
-                    background-color: #F6F5F1;
-                    padding: 0px;
-                    margin: 0px;
-                }
-                nav ul li a:hover {
-                    color: #DFE8E3;
-                }
-                h1 {
-                    display: flex;
-                    align-items: center;
-                    gap: 15px;
-                    font-weight: bold;
-                    color: #54278F;
-                    text-transform: uppercase;
-                    letter-spacing: 2px;
-                    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
-                }
-                h1 img {
-                    width: 50px;
-                    height: auto;
-                }
-                nav ul {
-                    display: flex;
-                    gap: 25px;
-                    list-style: none;
-                    padding: 0px;
-                }
-                ul li a {
-                    text-decoration: none;
-                    color: #54278F;
-                    font-weight: bold;
-                    text-transform: uppercase;
-                    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
-                }
-                .hero {
-                    position: relative;
-                    width: 100%;
-                    height: 620px;
-                }
-                .hero img {
-                    display: block; 
-                    width: 100%;
-                    height: 100%;
-                    object-fit: cover;
-                }
-                .banner:hover {
-                    color: white;
-                }
-                .banner {
-                    position: absolute;
-                    top: 50%;
-                    left: 50%;
-                    transform: translate(-50%, -50%);
+        <meta name="author" content="Elegance of Haya">
+        <link rel="icon" type="image/png" href="Image/icons/house.png">
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                line-height: 1.6;
+                padding: 0px;
+                margin: 0px;
+                background-color: #F2F3F4;
+            }
+            header {
+                display: flex;
+                justify-content: space-between;
+                font-weight: bold;
+                text-transform: uppercase;
+                text-decoration: none;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background-color: black;
+                color: aliceblue;
+                text-align: center;
+                padding: 32px;
+                margin: 0px;
+            }
+            nav ul, nav li {
+                display: flex;
+                gap: 20px;
+                padding: 20px;
+                margin: 0px;
+            }
+            nav li, nav a  {
+                text-decoration: none;
+                color: aliceblue;
+            }
+            #main-content {
+                padding: 40px 20px;
+            }
+            /*So, basically the issue is with the child <section> which is a full width container if you move the it from the main by targeting main it does nothing as it full width taking almost entire possible widht here*/
+            .card {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+            h2 {
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-weight: bold;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                font-size: xx-large;
+                color: #d81159;
+                padding: 10px;
+                margin: 5px;
+            }
 
-                    display: flex;
-                    gap: 30px;
-                    font-weight: bold;
-                    color: #F6F5F1;
-                    font-size: 2rem;
-                    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
-                }
-            </style>
-        </head>
-        <body>
-            <header>
-                <h1>
-                     <img src="Image/logo/scissor.png" type="image/png" alt="No Logo">
-                     THE ELEGANCE OF haya<span lang="ar" dir="rt1">حياء</span>
-                </h1>                
-                <nav>
-                    <ul>
-                        <li><a href="#home">HOME</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#contact">Contact Us</a></li>
-                        <li><a href="#portfolio">Portfolio</a></li>
-                    </ul>
-                </nav>
-            </header>
-            <main>
-                <div class="hero">
-                    <img src="Image/Photos/home image.jpg" alt="No image">
-                <div class="banner">
-                    <figcaption>
-                    <h2>Refined Presence</h2>
-                    <p lang="ar" dir="rtl">حضور راقٍ</p>
-                    </figcaption>
-                </div>
-            </div>
-                <section class="primary">
-                    <h2>Cascading Style Sheets.</h2>
-                    <p>CSS = presentation make the heading navy, make the paragraph 18px.</p>
-                </section>
-                <section>
-                    <article>
-                        <header>
-                            <h2></h2>
-                        </header>
-                        <footer>
-                        </footer>
-                    </article>
-                </section>
-                <section>
-                <table>
-                    <thead>
-                        <tr>
-                        <th></th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td></td>
-                        </tr>
-                    </tbody>
-                </table>
-                </section>
-            </main>
-            <footer role="contentinfo">
-            </footer>
-        </body>
-    </html>
+            #contentinfo {
+                background-color: black;
+                color: aliceblue;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-weight: bold;
+                text-align: center;
+                padding: 32px;
+                margin: 0px;
+            }
+            .card p {
+                font-family: 'Courier New', Courier, monospace;
+                font-weight: bold;
+                color: #fbb13c;
+                text-transform: uppercase;
+                margin: 0 10px;
+                border: 1px solid #fbb13c;
+                border-radius: 8px;
+                padding: 10px;
+                width: 55%;
+            }
+            .form {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                max-width: 600px;
+                padding: 40px 30px;
+            }
+            .field {
+                display: flex;
+                flex-direction: column;
+                padding: 30px 20px;
+                margin: 10px 5px;
+                border-radius: 10px;
+            }
+            legend {
+                font-family:Verdana, Geneva, Tahoma, sans-serif;
+                margin: 0 auto;
+                text-align: center;
+                text-transform: uppercase;
+                font-weight: bold;
+                color: #d81159;
+                padding: 10px;
+            }
+            label {
+                display: block;
+                margin-top: 15px;
+                margin-bottom: 5px;
+                font-weight: bold;
+                text-align: left;
+            }
+            input, select, textarea {
+                width: 100%;
+                padding: 10px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+                font-size: 16px;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            button {
+                background-color: #d81159;
+                color: white;
+                padding: 12px 40px;
+                border: none;
+                border-radius: 5px;
+                font-weight: bold;
+                font-size: 16px;
+                margin-top: 20px;
+                cursor: pointer;
+            }
+    </style>
+    </head>
+    <body>
+        <header>
+            <h1>The Elegance of Haya</h1>
+            <nav>
+                <ul>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#forms">Forms</a></li>
+                    <li><a href="#Login" class="btn">Login</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main id="main-content">
+                <section class="card"> <!--So, far I have targeted card container, h2, p and applied a flex to the class .card which hold all the elements inside this container now. thou forms are parent can be applied again-->
+                <h2>Welcome to Elegance of Haya</h2>
+                <p><q>Please complete the business, personal, and processing details below to 
+                    set up your account. Every field helps us tailor a seamless, secure partnership experience for your brand.</q></p>
+                <form class="form"> <!--Parent-->
+                    <fieldset class="field"> <!--1st Child-->
+                        <legend>The Elegance of Haya</legend> <!--Child of fieldset-->
+                        <label for="intro">Brand Story & Product Offering</label> <!---second chold of fieldset textarea being grandchild-->
+                        <textarea id="intro" name="intro" rows="8" placeholder="Tell us about your modest wear collection, fabrics, craftsmanship, and the values behind your brand"></textarea>
+                    </fieldset>
+                <fieldset class="field">
+                    <legend>Client Details</legend>
+                    <label for="client"></label>
+                    <input type="text" id="client" name="Client_ID" placeholder="Client-ID">
+                    <label for="enter-password"></label>
+                    <input type="password" id="enter-password" name="enter_password" placeholder="Password">
+                </fieldset> 
+                    <fieldset class="field">
+                        <legend>Business Information</legend>
+                        <label for="name" class="visually-hidden">Business Name</label>
+                        <input type="text" id="name" name="business_name" placeholder="e.g. Example Co.">
+                        <label for="type">Business Type</label>
+                        <input type="text" id="type" name="business_type" placeholder="e.g. Limited Liability Company">
+                        <label for="legal">Legal Name</label>
+                        <input type="text" id="legal" name="legal_name" placeholder="e.g. Example Co Enterprises Ltd">
+                        <label for="tax">Tax ID</label>
+                        <input type="text" id="tax" name="tax_id" placeholder="e.g. (123)456789">
+                        <label for="state-inc">State Inc</label>
+                        <input type="text" id="state-inc" name="state_inc" placeholder="e.g. KA">
+                        <label for="phone">Business Phone</label>
+                        <input type="tel" id="phone" name="business_phone" placeholder="e.g. +91 8614299582">
+                        <label for="site">Website</label>
+                        <input type="url" id="site" name="website" placeholder="e.g. https://example.com">
+                        <label for="business_postal_code">Postal Code</label>
+                        <input type="text" id="business_postal_code" name="business_postal_code" placeholder="e.g. 5638951">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" placeholder="e.g. Bengaluru">
+                        <label for="state">State</label>
+                        <input type="text" id="state" name="state" placeholder="e.g. KA">
+                        <label for="date">Business Start Date</label>
+                        <input type="date" id="date" name="business_start_date">
+                        <label for="year">Year</label>
+                        <input type="number" id="year" name="year" placeholder="e.g. 1990" min="1800" max="2026">
+                    </fieldset>
+                    <fieldset class="field">
+                        <legend>Your Information</legend>
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="first_name">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="last_name">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email_address">
+                        <label for="address">Home Address</label>
+                        <input type="text" id="address" name="home_address">
+                        <label for="home_postal_code">Postal Code</label>
+                        <input type="text" id="home_postal_code" name="home_postal_code">
+                        <label for="home_city">Home City</label>
+                        <input type="text" id="home_city" name="home_city">
+                        <label for="home_state">State</label>
+                        <input type="text" id="home_state" name="home_state">
+                        <label for="birth-year">Birthdate</label>
+                        <input type="date" id="birth-year" name="birth_date"> 
+                        <label for="ssn">SSN (last 4 digit)</label>
+                        <input type="text" id="ssn" name="ssn_last" placeholder="1234" inputmode="numeric" maxlength="4">
+                    </fieldset>
+                <fieldset class="field">
+                    <legend>Processing information</legend>
+                    <label for="Industry">Industry</label>
+                    <select id="Industry" name="business_structure">
+                        <option value=""  disabled selected>Choose a option...</option>
+                        <option value="Agriculture">Agriculture</option>
+                        <option value="Food & Beverages">Food & Beverages</option>
+                        <option value="Energy">Energy, Mining & Utilities</option>
+                        <option value="Automotive">Automotive</option>
+                        <option value="aerospace">aerospace</option>
+                        <option value="electronics">electronics</option>
+                        <option value="semiconductors">semiconductors</option>
+                        <option value="chemicals">chemicals</option>
+                        <option value="construction">construction</option>
+                        <option value="retail">retail</option>
+                        <option value="hospitality">hospitality</option>
+                        <option value="healthcare">healthcare</option>
+                        <option value="Software">Software</option>
+                        <option value="research">research and development</option>
+                        <option value="telecom">telecom</option>
+                    </select>
+                    <label for="description">Business Description</label>
+                    <textarea id="description" name="description" rows="6" placeholder="What services do you provide?"></textarea>
+                    <label for="charges">When do you charge your customer?</label>
+                    <select id="charges" name="charges">
+                        <option value=""  disabled selected>Choose a option...</option>
+                        <option value="advance">Advance / upfront</option>
+                        <option value="digital">Online/Digital/Prepaid</option>
+                        <option value="cash">Cash/Pay on Delivery (COD)</option>
+                        <option value="postpaid">Postpaid/Arrears</option>
+                        <option value="subscription">Subscription/Recurring</option>
+                        <option value="retainer">Retainer</option>
+                    </select>
+                    <label for="duration">When are services provided?</label>
+                    <select id="duration" name="duration">
+                        <option value=""  disabled selected>Choose a option...</option>
+                        <option value="daily">24(hours)</option>
+                        <option value="weekly">7 days</option>
+                        <option value="bi-weekly">14 days or 15 days</option>
+                        <option value="monthly">28 days, 30 days</option>
+                        <option value="quarterly">90 days or 3 months</option>
+                        <option value="semi-annual">180 days or 6 months</option>
+                        <option value="annual/yearly">365 days or 12 months</option>
+                    </select>
+                    <fieldset class="field">
+                        <legend>Do you offer subscription?</legend>
+                        <input type="radio" id="sub-yes" name="offers-subscription" value="yes">
+                        <label for="sub-yes">Yes</label>
+                        <input type="radio" id="sub-no" name="offers-subscription" value="no">
+                        <label for="sub-no">No</label>
+                    </fieldset>
+                    <label for="volume">Projected Annual Credit or Debit Card Volume</label>
+                    <select id="volume" name="volume">
+                        <option value=""  disabled selected>Choose a option...</option>
+                        <option value="Micro">$10,000</option>
+                        <option value="starter">$50,000</option>
+                        <option value="small">$250,000</option>
+                        <option value="growing">$1,000,000</option>
+                        <option value="mid-market">$25,00,000</option>
+                    </select>
+                    <label for="average">Average Credit or Debit Card Transaction</label>
+                    <select id="average" name="average">
+                        <option value=""  disabled selected>Choose a option...</option>
+                        <option value="micro">$100</option>
+                        <option value="starter">$500</option>
+                        <option value="small">$1000</option>
+                        <option value="growing">$1500</option>
+                        <option value="mid">$2000</option>
+                    </select>
+                    <label for="largest">Largest Credit or Debit Card Transaction</label>
+                    <select id="largest" name="largest">
+                        <option value=""  disabled selected>Choose a option...</option>
+                        <option value="micro">$1000</option>
+                        <option value="starter">$2000</option>
+                        <option value="small">$2500</option>
+                        <option value="growing">$5000</option>
+                        <option value="mid">$10000</option>
+                    </select>
+                </fieldset>
+                    <fieldset class="field">
+                        <legend>Banking Information</legend>
+                        <label for="routing_number">Routing Number</label>
+                        <input id="routing_number" name="routing_number" placeholder="e.g. 123456789">
+                        <label for="account">Account Number</label>
+                        <input id="account" name="account" placeholder="e.g. 123456789">
+                </fieldset>
+                <button type="submit">Agree and Submit Application</button>
+                </form>
+            </section>
+        </main>
+        <footer id="contentinfo">
+            <p>&copy; 2026 All Rights Reserved</p>
+        </footer>
+    </body>
+</html>
